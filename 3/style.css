@@ -1,0 +1,65 @@
+.bg {
+  background: radial-gradient(circle, #8a5fff, #feb47b);
+}
+h1 {
+  color: rgb(255, 255, 255) !important;
+  text-align: center;
+}
+b {
+  background-color: rgba(255, 0, 0, 0.3);
+  color: white;
+  font-size: larger;
+}
+.card1 {
+  display: flex;
+  margin-top: 50px;
+  margin-left: 20px;
+  left: 20%;
+}
+
+.card {
+  display: flex;
+  position: relative;
+  width: fit-content;
+  border: 3px solid rgb(255, 153, 0);
+  box-shadow: 5px 10px 10px rgb(255, 255, 255);
+  border-radius: 10px;
+  margin-top: 50px;
+  animation: slide 3s;
+  margin-left: 50px;
+}
+a {
+  color: rgb(0, 0, 0);
+}
+.container {
+  background: radial-gradient(circle, #8a5fff, #feb47b);
+  background-size: cover;
+  color: rgb(0, 0, 0);
+  border: 3px solid transparent;
+  box-shadow: 3px 10px 10px #8a5fff;
+  border-radius: 10px;
+  width: 80%;
+  margin: 40px auto;
+  padding: 40px;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.05);
+  box-shadow: 5px 15px 25px rgba(138, 95, 255, 0.7);
+  background: radial-gradient(circle, #a56fff, #ffca7b);
+}
+
+/*ANIMAZIONI*/
+@keyframes slide {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(100px);
+  }
+}
